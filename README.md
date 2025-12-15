@@ -1,1 +1,0 @@
-# natal_leonardo5lt4yg
